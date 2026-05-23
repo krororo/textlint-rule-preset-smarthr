@@ -1,1 +1,4 @@
 minimumReleaseAge: 10800 # 7 days
+minimumReleaseAgeExclude:
+  # Renovate security update: qs@<6.14.1@6.15.2
+  - qs@<6.14.1@6.15.2
